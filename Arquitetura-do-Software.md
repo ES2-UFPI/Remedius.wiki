@@ -1,0 +1,1 @@
+Nesta página estão contidas informações sobre a arquitetura do **Remedius**.
