@@ -52,3 +52,68 @@ Para o módulo de notificações, utiliza-se um sistema de **mensagens assíncro
 - **Backend**: Construído em **Java com Spring Boot** para a criação das APIs que suportam a comunicação com a Interface do Usuário e o gerenciamento dos dados do sistema.
 - **Banco de Dados**: **PostgreSQL** para dados relacionais.
 - **Notificações e Agendamento**: **Firebase Cloud Messaging** para notificações e funcionalidades do Spring Boot para tarefas assíncronas, como agendamento de lembretes de medicações.
+
+---
+
+# Detalhamento dos Módulos
+
+## Módulo de Interface do Usuário (UI)
+
+Este módulo é responsável pela interação com o usuário, exibindo informações e capturando entradas de forma intuitiva e acessível. Ele permite que pacientes e profissionais de saúde visualizem e gerenciem dados de medicações.
+
+### Funcionalidades:
+- **Cadastro e Autenticação de Usuário**: Permite que novos usuários se cadastrem e façam login na plataforma.
+- **Visualização de Medicações**: Exibe a lista de medicações cadastradas para o usuário, com detalhes de dosagem, frequência e horários.
+- **Configuração de Alarmes e Notificações**: Opção para o usuário definir suas preferências de alarme e lembretes.
+- **Exportação de Dados**: Exporta informações de medicação e histórico para PDF, permitindo compartilhamento fácil.
+
+### Tecnologias Utilizadas:
+- **React Native** (para desenvolvimento multiplataforma)
+- **Firebase Authentication** (para autenticação segura)
+
+## Módulo de Lógica de Negócio
+
+### Descrição
+Este módulo gerencia as regras de negócio do sistema, executando validações, cálculos e operações essenciais. Ele é o núcleo do sistema, onde são processados dados de medicação, alertas e rotinas de estoque.
+
+### Funcionalidades:
+- **Cadastramento de Medicações**: Permite o registro de novas medicações com informações detalhadas, como nome, dosagem e horários.
+- **Gerenciamento de Alergias e Comorbidades**: Permite o registro de alergias e comorbidades, evitando prescrições e notificações de uso inadequado.
+- **Geração de Resumo Simplificado de Bula**: Extrai informações essenciais de cada medicação para fornecer um resumo para o usuário.
+- **Monitoramento de Estoque e Notificação**: Controla a quantidade de medicação disponível e alerta o usuário quando o estoque está baixo.
+- **Notificações e Alarmes**: Gera e envia notificações para lembrá-los sobre os horários de administração.
+
+### Padrões de Projeto Utilizados:
+- **Fachada**
+- **Prototype**
+
+### Tecnologias Utilizadas:
+- **Spring Boot (Java)** para lógica de negócio
+- **React Native Framework** para APIs
+
+## Módulo de Persistência de Dados
+
+### Descrição
+Este módulo é responsável pelo armazenamento seguro e organizado dos dados do sistema. Ele gerencia informações sobre os usuários, medicações, histórico de uso e notificações.
+
+### Funcionalidades:
+- **Armazenamento de Dados de Usuário**: Guarda as informações de perfil do paciente e do profissional de saúde.
+- **Armazenamento de Medicações**: Salva dados detalhados de cada medicação registrada.
+- **Histórico de Uso de Medicação**: Armazena o histórico de uso, incluindo datas e horários de administração, para análise e consulta.
+- **Controle de Estoque**: Mantém o registro das quantidades de cada medicamento disponível.
+
+### Tecnologias Utilizadas:
+- **PostgreSQL** para dados relacionais (usuários e histórico de uso)
+
+## Módulo de Notificações e Alarmes
+
+### Descrição
+Este módulo é responsável por gerar e enviar alertas e lembretes automáticos sobre a administração de medicamentos e o nível de estoque.
+
+### Funcionalidades:
+- **Configuração de Alarmes**: Permite que o usuário configure os horários para alarmes de administração de medicação.
+- **Envio de Lembretes**: Envia notificações ao usuário sobre o horário de uso do medicamento, garantindo adesão ao tratamento.
+- **Alertas de Estoque Baixo**: Notifica o usuário quando um medicamento está próximo de acabar, para que ele possa fazer a reposição.
+
+### Tecnologias Utilizadas:
+- **Firebase Cloud Messaging** (para notificações em tempo real)
