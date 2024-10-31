@@ -16,19 +16,19 @@ O sistema adota o padrão **MVC** (Model-View-Controller), no qual a **Interface
 
 Os módulos do Remedius comunicam-se principalmente por meio de **APIs RESTful**. Essa abordagem permite que a Interface do Usuário envie requisições à Lógica de Negócio e receba respostas de maneira independente, desacoplando as camadas e simplificando a escalabilidade do sistema.
 
-#### Model (Modelo - Persistência de Dados)
+#### Model (Modelo - Persistência de Dados):
 
 O **Model** representa a camada de dados e persistência do sistema. Ele armazena e recupera as informações do banco de dados, como dados de usuários, medicamentos, prescrições, histórico de uso e configurações de notificações.
 
 No contexto do Remedius, o Model é implementado por meio de um banco de dados **PostgreSQL**, para dados estruturados. Todas as atualizações, inserções e consultas ao banco de dados são realizadas nesta camada, e o Controller interage diretamente com o Model para enviar e buscar dados.
 
-#### View (Visão - Interface do Usuário)
+#### View (Visão - Interface do Usuário):
 
 A **View** é responsável pela interface do usuário, exibindo dados e capturando interações dos usuários (pacientes e profissionais de saúde). No Remedius, a View é desenvolvida em **React Native** para fornecer uma experiência multiplataforma em dispositivos móveis e navegadores.
 
 A View não possui lógica de negócios; sua responsabilidade é apenas exibir as informações e enviar comandos para o Controller. Assim, qualquer operação solicitada pelo usuário, como registrar uma nova medicação ou consultar o histórico, é direcionada ao Controller.
 
-#### Controller (Controlador - Lógica de Negócio)
+#### Controller (Controlador - Lógica de Negócio):
 
 O **Controller** é o núcleo da lógica de negócio. Ele processa as interações que chegam da View, aplica as regras do sistema, valida dados e decide como responder. No Remedius, o Controller é implementado com o uso do **Spring Boot (Java)** para gerenciar a lógica e as APIs.
 
