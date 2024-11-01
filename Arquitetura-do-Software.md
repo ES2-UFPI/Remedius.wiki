@@ -129,3 +129,34 @@ Usa o padrão Observer que observa o estoque e o histórico de uso, notificando 
 
 ### Tecnologias Utilizadas:
 - **Firebase Cloud Messaging** (para notificações em tempo real)
+
+# Diagrama de Implantação: Descrição Textual do Mapeamento Físico do Sistema
+
+O mapa físico do sistema é composto pelos seguintes elementos:
+
+## Dispositivo do Usuário (Mobile ou Web)
+
+- **Interface**: Construída com React Native, acessível em dispositivos móveis e navegadores modernos.
+- **Comunicação**: Utiliza APIs RESTful para realizar operações, exibir dados de medicação e capturar interações.
+
+## Servidor de Aplicação (Backend)
+
+- **Tecnologia**: Desenvolvido com Spring Boot, concentrando a lógica de negócios e gerenciando validações e tratamento de requisições dos usuários.
+- **Responsabilidades**:
+  - Inclui o controlador (Controller), que recebe as requisições da Interface do Usuário.
+  - Aplica regras de negócio e acessa o Model para consultar ou persistir dados.
+
+## Servidor de Banco de Dados (PostgreSQL)
+
+- **Função**: Responsável pelo armazenamento seguro das informações dos usuários, medicações e histórico de uso.
+- **Interação**: Conecta-se diretamente ao servidor de aplicação via a camada DAO, que encapsula a lógica de acesso ao banco de dados.
+
+## Serviços de Notificação (Firebase Cloud Messaging)
+
+- **Função**: Gera e entrega notificações aos dispositivos dos usuários sobre alarmes de medicação e status do estoque.
+- **Comunicação**: Envia mensagens de forma assíncrona, garantindo que as notificações sejam entregues com baixa latência.
+
+## Comunicação entre Componentes
+
+Esses componentes se comunicam por meio de **APIs RESTful**, organizados para manter a interface desacoplada da lógica de negócios. Isso garante a modularidade e facilita futuras manutenções e escalabilidade.
+
