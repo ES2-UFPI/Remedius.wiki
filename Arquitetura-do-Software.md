@@ -130,7 +130,9 @@ Usa o padrão Observer que observa o estoque e o histórico de uso, notificando 
 ### Tecnologias Utilizadas:
 - **Firebase Cloud Messaging** (para notificações em tempo real)
 
-# Diagrama de Implantação: Descrição Textual do Mapeamento Físico do Sistema
+---
+
+# Diagrama de Implantação
 
 O mapa físico do sistema é composto pelos seguintes elementos:
 
