@@ -61,6 +61,7 @@ Para o módulo de notificações, utiliza-se um sistema de **mensagens assíncro
 
 ## Módulo de Interface do Usuário (UI)
 
+### Descrição:
 Este módulo é responsável pela interação com o usuário, exibindo informações e capturando entradas de forma intuitiva e acessível. Ele permite que pacientes e profissionais de saúde visualizem e gerenciem dados de medicações.
 
 ### Funcionalidades:
@@ -68,6 +69,9 @@ Este módulo é responsável pela interação com o usuário, exibindo informaç
 - **Visualização de Medicações**: Exibe a lista de medicações cadastradas para o usuário, com detalhes de dosagem, frequência e horários.
 - **Configuração de Alarmes e Notificações**: Opção para o usuário definir suas preferências de alarme e lembretes.
 - **Exportação de Dados**: Exporta informações de medicação e histórico para PDF, permitindo compartilhamento fácil.
+
+### Cenário de Padrão de Projeto:
+Utiliza o padrão MVC, onde a View (UI) interage com o Controller para enviar e receber informações, mantendo a interface simples e separada da lógica de negócios.
 
 ### Tecnologias Utilizadas:
 - **React Native** (para desenvolvimento multiplataforma)
@@ -85,9 +89,9 @@ Este módulo gerencia as regras de negócio do sistema, executando validações,
 - **Monitoramento de Estoque e Notificação**: Controla a quantidade de medicação disponível e alerta o usuário quando o estoque está baixo.
 - **Notificações e Alarmes**: Gera e envia notificações para lembrá-los sobre os horários de administração.
 
-### Padrões de Projeto Utilizados:
-- **Fachada**
-- **Prototype**
+### Cenário de Padrão de Projeto:
+- **Fachada:** Utilizado para centralizar e simplificar o acesso aos subsistemas, permitindo que a Interface do Usuário interaja de forma simplificada com as funcionalidades complexas.
+- **Prototype:** Facilita a criação de novos objetos de medicação a partir de modelos predefinidos, como medicamentos com diferentes dosagens e frequências.
 
 ### Tecnologias Utilizadas:
 - **Spring Boot (Java)** para lógica de negócio
@@ -104,6 +108,9 @@ Este módulo é responsável pelo armazenamento seguro e organizado dos dados do
 - **Histórico de Uso de Medicação**: Armazena o histórico de uso, incluindo datas e horários de administração, para análise e consulta.
 - **Controle de Estoque**: Mantém o registro das quantidades de cada medicamento disponível.
 
+### Cenário de Padrão de Projeto:
+Usa o padrão DAO (Data Access Object) para encapsular o acesso ao banco de dados, permitindo que o Controller interaja com os dados sem se preocupar com a complexidade da persistência.
+
 ### Tecnologias Utilizadas:
 - **PostgreSQL** para dados relacionais (usuários e histórico de uso)
 
@@ -116,6 +123,9 @@ Este módulo é responsável por gerar e enviar alertas e lembretes automáticos
 - **Configuração de Alarmes**: Permite que o usuário configure os horários para alarmes de administração de medicação.
 - **Envio de Lembretes**: Envia notificações ao usuário sobre o horário de uso do medicamento, garantindo adesão ao tratamento.
 - **Alertas de Estoque Baixo**: Notifica o usuário quando um medicamento está próximo de acabar, para que ele possa fazer a reposição.
+
+### Cenário de Padrão de Projeto:
+Usa o padrão Observer que observa o estoque e o histórico de uso, notificando o usuário sempre que um limite é atingido, como um estoque baixo.
 
 ### Tecnologias Utilizadas:
 - **Firebase Cloud Messaging** (para notificações em tempo real)
