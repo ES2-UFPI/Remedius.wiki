@@ -134,6 +134,8 @@ Usa o padrão Observer que observa o estoque e o histórico de uso, notificando 
 
 # Diagrama de Implantação
 
+![implantação drawio (1)](https://github.com/user-attachments/assets/13b242fe-62be-4c52-8f80-4bc01f28c7c7)
+
 O mapa físico do sistema é composto pelos seguintes elementos:
 
 ## Dispositivo do Usuário (Mobile ou Web)
