@@ -14,8 +14,6 @@ O **Remedius** é uma aplicação projetada para auxiliar pacientes e profission
 
 O sistema adota o padrão **MVC** (Model-View-Controller), no qual a **Interface do Usuário (View)** interage com o **Controller (Lógica de Negócio)**, que processa os dados e os atualiza no **Model (Persistência de Dados)**. Essa estrutura permite o desenvolvimento, a manutenção e a escalabilidade de cada componente de forma isolada.
 
-![](https://i.imgur.com/Se9CArt.jpeg)
-
 ## Comunicação entre Módulos
 
 Os módulos do Remedius comunicam-se principalmente por meio de **APIs RESTful**. Essa abordagem permite que a Interface do Usuário envie requisições à Lógica de Negócio e receba respostas de maneira independente, desacoplando as camadas e simplificando a escalabilidade do sistema.
@@ -43,6 +41,9 @@ Algumas funções do Controller no Remedius incluem:
 - **Aplicar lógica de conflitos de alergia**: Ao registrar uma nova medicação, o Controller verifica a existência de alergias cadastradas e previne possíveis conflitos.
 
 Para o módulo de notificações, utiliza-se um sistema de **mensagens assíncronas**, via **Firebase Cloud Messaging**, para garantir que alarmes e lembretes sejam entregues no horário correto sem impactar outras operações do sistema.
+
+Abaixo, uma figura esquematizada ilustrando como ocorre a conexão entre os componentes do padrão arquitetural no contexto do software 'Remedius'.
+![](https://i.imgur.com/Se9CArt.jpeg)
 
 ## Integrações e Componentes Externos
 
