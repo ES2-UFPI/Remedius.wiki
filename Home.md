@@ -62,7 +62,7 @@ Criação de uma tabela simples e inserção de dados.
 
 > `SELECT * FROM exemplo_usuarios;`
 
-### Exemplo de Persistência (local e servidor):
+### Exemplo de Persistência (local e servidor)
 
 Este exemplo mostra como salvar dados e acessar a persistência de dados usando o PostgreSQL.
 
@@ -83,7 +83,7 @@ Este exemplo mostra como salvar dados e acessar a persistência de dados usando 
 
 > `UPDATE produtos SET quantidade = quantidade - 1 WHERE nome = 'Notebook';`
 
-### Exemplo de Comunicação com Servidor:
+### Exemplo de Comunicação com Servidor
 
 Para conectar uma aplicação (como um backend em Java com Spring Boot) ao PostgreSQL, você deve:
 
