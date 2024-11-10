@@ -7,6 +7,8 @@ Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
 
 [PostgreeSQL](https://drive.google.com/file/d/1-j96Ebl_Ge-vVbQnWExSdEwCop4xFqMW/view?usp=sharing), por Émery Freitas.
 
+[Java e SpringBoot](https://youtu.be/GwAwdTMwyTI), por Carlos Daniel.
+
 # Páginas
 Referentes às versões por escrito dos tutoriais desenvolvidos.
 
