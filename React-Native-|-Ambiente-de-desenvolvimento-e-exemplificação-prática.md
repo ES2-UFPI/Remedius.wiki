@@ -1,5 +1,5 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/1/18/React_Native_Logo.png)
-> Alternativa de [vídeo](https://www.youtube.com/watch?v=wEi0P2_7ElQ) para este tutorial.
+> Alternativa de [vídeo](https://youtu.be/wEi0P2_7ElQ) para este tutorial.
 # Introdução
 
 O React Native é um framework de desenvolvimento móvel criado pelo Facebook que permite criar aplicativos nativos para iOS e Android usando JavaScript e React. Este tutorial irá guiá-lo através do processo de configuração do ambiente e criação do seu primeiro aplicativo.
