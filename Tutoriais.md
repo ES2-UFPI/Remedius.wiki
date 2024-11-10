@@ -3,7 +3,7 @@ Esta página disponibiliza todos os tutoriais das Ferramentas utilizadas no dese
 # Vídeos
 Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
 
-[React Native](https://www.youtube.com/watch?v=wEi0P2_7ElQ), por Raffael Fernandes.
+[React Native](https://youtu.be/wEi0P2_7ElQ), por Raffael Fernandes.
 
 [PostgreeSQL](https://drive.google.com/file/d/1-j96Ebl_Ge-vVbQnWExSdEwCop4xFqMW/view?usp=sharing), por Émery Freitas.
 
