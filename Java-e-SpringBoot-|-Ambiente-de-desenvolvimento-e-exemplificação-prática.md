@@ -1,6 +1,6 @@
-# **Tutorial: Configuração do Ambiente Java com Spring Boot e Eclipse**
+# **Tutorial de Instalação e Configuração do Ambiente Java com Spring Boot e Eclipse**
 
-Este tutorial apresenta como configurar um ambiente de desenvolvimento para projetos Java utilizando o **Spring Boot** e a **IDE Eclipse**. Você aprenderá a instalar as ferramentas necessárias e a criar um projeto funcional.
+Este tutorial apresenta uma passo a passo de como configurar o ambiente de desenvolvimento para projetos **Java** utilizando o **Spring Boot** e a **IDE Eclipse**.
 
 ---
 
@@ -71,7 +71,7 @@ Este tutorial apresenta como configurar um ambiente de desenvolvimento para proj
 1. No menu do Eclipse, clique em **File > Import**.
 2. Selecione **Existing Maven Projects**.
 3. Navegue até a pasta onde o projeto Spring Boot foi extraído.
-4. Clique em **Finish**.
+4. Selecione-a.
 
 ---
 
@@ -111,7 +111,7 @@ public class HelloWorldController {
     public String helloWorld() {
         return "Hello, World!";
     }
-}
+}```
 
 ### Passo 2: Testar a Aplicação
 1. Abra um navegador e acesse http://localhost:8080/.
