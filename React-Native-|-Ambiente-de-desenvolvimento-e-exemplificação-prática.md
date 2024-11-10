@@ -249,4 +249,4 @@ Use constantes para cores e medidas comuns
 
 
 # Conclusão
-Este tutorial cobriu os fundamentos para começar com React Native. À medida que você se familiariza com estas ferramentas e conceitos,recomendamos que explore a documentação oficial e recursos da comunidade para aprofundar seu conhecimento. O React Native é visivelmente uma ferramenta poderosa para o desenvolvimento front-end de uma aplicação elegante, portável e simplificada, evidenciando o porquê escolhemos esta ferramenta para a implementação do software **Remedius**.
+Este tutorial cobriu os fundamentos para começar com React Native. À medida que você se familiariza com estas ferramentas e conceitos, recomendamos que explore a documentação oficial e recursos da comunidade para aprofundar seu conhecimento. O React Native é visivelmente uma ferramenta poderosa para o desenvolvimento front-end de uma aplicação elegante, portável e simplificada, evidenciando o porquê escolhemos esta ferramenta para a implementação do software **Remedius**.
