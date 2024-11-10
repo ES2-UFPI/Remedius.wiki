@@ -7,4 +7,5 @@ Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
 
 # Páginas
 Referentes às versões por escrito dos tutoriais desenvolvidos.
+[React Native](https://github.com/ES2-UFPI/Remedius/wiki/React-Native-%7C-Ambiente-de-desenvolvimento-e-exemplifica%C3%A7%C3%A3o-pr%C3%A1tica), por Raffael Fernandes.
 
