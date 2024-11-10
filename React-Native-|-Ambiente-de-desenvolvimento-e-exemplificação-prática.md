@@ -137,7 +137,7 @@ Armazena apenas strings;
 
 Tem capacidade de armazenamento maior que o localStorage;
 
-##Instalação com o Expo
+## Instalação com o Expo
 
     expo install @react-native-async-storage/async-storage
 
