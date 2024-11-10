@@ -145,3 +145,108 @@ O AsyncStorage faz uso de funções nativas que realizam operações básicas de
 Abaixo, uma exemplificação de código utilizando a função de persistência local, possibilitada por esta ferramenta.
 
 Código: [Persistência Local](https://pastebin.com/Q1mWCJph)
+
+# Projeto com Persistência e Comunicação com Servidor
+
+A persistência em servidor permite que os dados sejam armazenados remotamente, diferente da persistência local, possibilitando que os dados sejam acessados de diferentes dispositivos e permaneçam seguros mesmo se o aplicativo for desinstalado. O React Native também possibilita a comunicação com o servidor de maneira fácil e eficiente, como poderemos ver ao longo dos próximos passos deste tutorial.
+
+Para simular um servidor, faremos o uso da biblioteca **json-server**, que simula uma instância de servidor a partir de um arquivo JSON. Podemos instalar esta biblioteca da seguinte forma:
+
+    npm install -g json-server
+
+Depois disso, crie um arquivo **db.json** na raiz do seu projeto React Native, pois ele deve poder ser acessado pelo código index da aplicação. No arquivo db.json, defina a estrutura inicial dos dados:
+
+    {
+      "dados": []
+    }
+
+No exemplo, iniciamos o arquivo JSON com o campo "dados", que definirá um ENDPOINT para a API da instância do servidor.
+Isso criará automaticamente endpoints para:
+
+* GET /dados (listar todas as notas)
+* POST /dados (criar nova nota)
+* DELETE /dados/:id (deletar uma nota)
+* PUT /dados/:id (atualizar uma nota)
+
+Feito isto, podemos agora iniciar o nosso servidor com o seguinte código, escutando na porta 3000:
+
+    json-server --watch db.json --port 3000
+
+## Integrando com o React Native
+O ponto mais importante agora é entender como nosso app vai se comunicar com o servidor. Definimos uma constante com a URL da API no código da nossa aplicação:
+
+     const API_URL = 'http://localhost:3000/dados';
+
+> 🚨 Atenção: Se estiver testando em um dispositivo físico, substitua 'localhost' pelo IP da sua máquina na rede local (ex: 192.168.1.5);
+
+Esta constante será utilizada para acessar e modificar diretamente os dados do nosso servidor simulado. Abaixo, um exemplo prático de interface que Salva, Recupera e Deleta notas de um servidor.
+
+Código: [Persistência e Comunicação com Servidor](https://pastebin.com/573z3kcN)
+
+## Fluxo de Dados
+Vamos entender como os dados fluem no nosso app de exemplo:
+
+### Carregamento Inicial
+
+Quando o app abre, fazemos uma requisição GET para buscar todas as notas
+
+Os dados são armazenados no estado do React usando useState
+
+Exibimos um loading enquanto os dados carregam
+
+
+
+### Salvando Notas
+
+Usuário digita o texto
+Ao pressionar "Salvar", enviamos uma requisição POST
+
+O servidor gera um ID único automaticamente
+
+Recarregamos a lista para mostrar a nova nota
+
+### Deletando Notas
+
+Ao pressionar "Deletar", enviamos uma requisição DELETE
+
+A nota é removida do servidor
+
+Atualizamos a lista localmente
+
+# Dicas e Boas Práticas
+
+## Organização do Código
+
+Use uma estrutura de pastas consistente
+
+Separe componentes lógicos de componentes de apresentação
+
+Mantenha componentes pequenos e reutilizáveis
+
+## Performance
+
+Use React.memo() para componentes que renderizam frequentemente
+
+Evite loops em renderizações
+
+Otimize imagens antes de usar
+
+## Estilo
+
+Use StyleSheet.create() em vez de objetos de estilo inline
+
+Mantenha estilos próximos aos componentes
+
+Use constantes para cores e medidas comuns
+
+# Recursos Adicionais
+
+[Documentação oficial do React Native](https://reactnative.dev/docs/getting-started)
+
+[Documentação do Expo](https://docs.expo.dev/)
+
+[React Navigation](https://reactnavigation.org/)
+
+
+# Conclusão
+Este tutorial cobriu os fundamentos para começar com React Native. À medida que você se familiariza com estas ferramentas e conceitos,recomendamos que explore a documentação oficial e recursos da comunidade para aprofundar seu conhecimento. O React Native é visivelmente uma ferramenta poderosa para o desenvolvimento front-end de uma aplicação elegante, portável e simplificada, evidenciando o porquê escolhemos esta ferramenta para a implementação do software **Remedius**.
