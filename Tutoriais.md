@@ -5,8 +5,12 @@ Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
 
 [React Native](https://www.youtube.com/watch?v=wEi0P2_7ElQ), por Raffael Fernandes.
 
+[PostgreeSQL](https://drive.google.com/file/d/1-j96Ebl_Ge-vVbQnWExSdEwCop4xFqMW/view?usp=sharing), por Émery Freitas.
+
 # Páginas
 Referentes às versões por escrito dos tutoriais desenvolvidos.
 
 [React Native](https://github.com/ES2-UFPI/Remedius/wiki/React-Native-%7C-Ambiente-de-desenvolvimento-e-exemplifica%C3%A7%C3%A3o-pr%C3%A1tica), por Raffael Fernandes.
+
+[PostgreeSQL](https://github.com/ES2-UFPI/Remedius/wiki/PostgreeSQL-%7C-Ambiente-de-desenvolvimento-e-exemplifica%C3%A7%C3%A3o-pr%C3%A1tica), por Émery Freitas.
 
