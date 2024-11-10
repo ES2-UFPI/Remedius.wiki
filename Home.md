@@ -7,7 +7,7 @@ Material básico necessário para a utilização das tecnologias selecionadas no
 ## Tutorial de PostgreeSQL
 Os tópicos abaixo destacam os principais passos a serem seguidos para a utilização correta da ferramenta de manipulação de dados PostgreeSQL. Demonstrações como instalação, preparação do ambiente e algumas exemplificações serão apresentadas abaixo por meio de descrições, links e um vídeo demonstrativo. 
 
-Vídeo demonstrativo de uso básico do PostgreeSQL. 
+[Vídeo](https://drive.google.com/file/d/1-j96Ebl_Ge-vVbQnWExSdEwCop4xFqMW/view?usp=sharing) demonstrativo de uso básico do PostgreeSQL. 
 
 ### Preparação do ambiente de trabalho
 1. **Instalação**
