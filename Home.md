@@ -5,7 +5,9 @@ Bem vindo a Wiki do projeto **Remedius**
 # Tutoriais
 Material básico necessário para a utilização das tecnologias selecionadas no projeto **Remedius**.  
 ## Tutorial de PostgreeSQL
-Os tópicos abaixo destacam os principais passos a serem seguidos para a utilização correta da ferramenta de manipulação de dados PostgreeSQL. Demonstrações como instalação, preparação do ambiente e algumas exemplificações serão apresentadas abaixo por meio de descrições, links e um vídeo demonstrativo.  
+Os tópicos abaixo destacam os principais passos a serem seguidos para a utilização correta da ferramenta de manipulação de dados PostgreeSQL. Demonstrações como instalação, preparação do ambiente e algumas exemplificações serão apresentadas abaixo por meio de descrições, links e um vídeo demonstrativo. 
+
+Vídeo demonstrativo de uso básico do PostgreeSQL. 
 
 ### Preparação do ambiente de trabalho
 1. **Instalação**
@@ -81,6 +83,39 @@ Este exemplo mostra como salvar dados e acessar a persistência de dados usando 
 
 > `UPDATE produtos SET quantidade = quantidade - 1 WHERE nome = 'Notebook';`
 
+### Exemplo de Comunicação com Servidor:
+
+Para conectar uma aplicação (como um backend em Java com Spring Boot) ao PostgreSQL, você deve:
+
+1. No arquivo application.properties do Spring Boot, configure a URL do PostgreSQL, nome de usuário e senha:
+
+> `spring.datasource.url, spring.datasource.username, spring.datasource.password.`
+
+* Defina o valor spring.jpa.hibernate.ddl-auto como update para gerenciar o esquema do banco automaticamente.
+
+2. Criar uma Entidade JPA:
+
+* Crie uma classe de modelo, representando a entidade no banco de dados (por exemplo, Usuario).
+
+* Use anotações @Entity, @Id, e @GeneratedValue para mapear a classe ao banco.
+
+3. Criar o Repositório:
+
+* Crie uma interface que estenda JpaRepository para interagir com o banco de dados (por exemplo, UsuarioRepository).
+
+* O Spring Boot gerenciará automaticamente as operações de persistência.
+
+4. Criar o Controlador REST:
+
+* Crie um controlador para definir os endpoints REST (por exemplo, @GetMapping para listar e @PostMapping para criar registros).
+
+* Configure o controlador para utilizar o repositório e realizar operações no PostgreSQL.
+
+5. Executar o Projeto:
+
+* Execute o projeto com ./mvnw spring-boot:run.
+
+O Spring Boot se conectará ao PostgreSQL e estará pronto para aceitar requisições e interagir com o banco de dados através dos endpoints criados.
 
 
 
