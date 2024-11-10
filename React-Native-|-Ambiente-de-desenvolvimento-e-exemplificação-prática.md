@@ -124,3 +124,24 @@ Cria um túnel seguro via internet;
 Funciona mesmo em redes diferentes;
 
 Mais lento que a conexão local.
+
+# Projeto com Persistência Local, utilizando AsyncStorage
+
+AsyncStorage é uma solução de armazenamento local assíncrono, persistente e global para React Native. É similar ao localStorage do navegador, mas:
+
+É assíncrono (usa Promises);
+
+Armazena apenas strings;
+
+É global para todo o aplicativo;
+
+Tem capacidade de armazenamento maior que o localStorage;
+
+##Instalação com o Expo
+
+    expo install @react-native-async-storage/async-storage
+
+O AsyncStorage faz uso de funções nativas que realizam operações básicas de Salvar, Recuperar e Deletar dados do armazenamento local.
+Abaixo, uma exemplificação de código utilizando a função de persistência local, possibilitada por esta ferramenta.
+
+Código: [Persistência Local](https://pastebin.com/Q1mWCJph)
