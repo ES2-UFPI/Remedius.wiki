@@ -49,7 +49,15 @@ Este tutorial apresenta uma passo a passo de como configurar o ambiente de desen
 
 ---
 
-## **3. Instalando o Eclipse**
+## **3. Instalando o docker**
+O docker será utilizado para rodar o banco de dados Postgres sem precisar baixar imensos arquivos de configuração no computador
+
+[Windows](https://www.docker.com/products/docker-desktop/)
+
+[Linux](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+
+
+## **4. Instalando o Eclipse**
 
 ### **Passo 1: Download do Eclipse**
 - Acesse [Eclipse Downloads](https://www.eclipse.org/downloads/).
@@ -62,7 +70,7 @@ Este tutorial apresenta uma passo a passo de como configurar o ambiente de desen
 
 ---
 
-## **4. Importando o Projeto Spring Boot no Eclipse**
+## **5. Importando o Projeto Spring Boot no Eclipse**
 
 ### **Passo 1: Abrir o Eclipse**
 - Escolha o workspace padrão ou configure um personalizado.
@@ -75,7 +83,7 @@ Este tutorial apresenta uma passo a passo de como configurar o ambiente de desen
 
 ---
 
-## **5. Estrutura do Projeto Spring Boot**
+## **6. Estrutura do Projeto Spring Boot**
 
 Após importar o projeto, você verá a seguinte estrutura:
 
@@ -85,7 +93,7 @@ Após importar o projeto, você verá a seguinte estrutura:
 
 ---
 
-## **6. Executando o Projeto**
+## **7. Executando o Projeto**
 
 1. Localize a classe principal no pacote `com.example.demo`.
 2. Clique com o botão direito na classe e selecione **Run As > Java Application**.
@@ -93,7 +101,7 @@ Após importar o projeto, você verá a seguinte estrutura:
 
 ---
 
-## **7. Criando um Controller no Spring Boot**
+## **8. Criando um Controller no Spring Boot**
 
 ### **Passo 1: Criar uma Classe Controller**
 1. No Eclipse, crie uma nova classe no pacote `com.example.demo`.
