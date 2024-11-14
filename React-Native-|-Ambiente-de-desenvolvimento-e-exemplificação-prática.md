@@ -172,6 +172,16 @@ Feito isto, podemos agora iniciar o nosso servidor com o seguinte código, escut
 
     json-server --watch db.json --port 3000
 
+## Scripts Fake server
+
+Rode o script para criar os medicamentos falsos
+
+    `npm run generate-fake`
+
+Rode o script para criar a api
+
+     `npm run fake-api`
+
 ## Integrando com o React Native
 O ponto mais importante agora é entender como nosso app vai se comunicar com o servidor. Definimos uma constante com a URL da API no código da nossa aplicação:
 
