@@ -15,6 +15,7 @@
 
 | Backlog Item                   | Atividade                                                     | Issues               | Pontos | Responsável               | Finalizada |
 |--------------------------------|---------------------------------------------------------------|----------------------|--------|---------------------------|------------|
+| **PB-1: Cadastro de Uso de Medicações** | Criar protótipo de tela inicial (Front-end)                    | [#21](https://github.com/ES2-UFPI/Remedius/issues/21) | 4      |                           | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Criar Interface de Cadastro de Medicações                    | [#2](https://github.com/ES2-UFPI/Remedius/issues/2) | 5      |                           | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Validar Dados de Entrada                                      | [#3](https://github.com/ES2-UFPI/Remedius/issues/3) | 3      |                           | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Integração com Backend para Salvar Dados                     | [#5](https://github.com/ES2-UFPI/Remedius/issues/5) | 5      |                           | [ ]        |
