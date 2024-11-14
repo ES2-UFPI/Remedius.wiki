@@ -10,18 +10,6 @@
 | **Duração**       | 14 dias        |
 | **Líder**         | [Raffael Ferreira](#) |
 
-## História planejada do Sprint
-# Sprint 1
-
-## Informações do Sprint
-
-| Descrição       | Valor          |
-|------------------|----------------|
-| **Data de início** | 14/11/2024    |
-| **Data de término**| 28/11/2024    |
-| **Total de pontos**| 125           |
-| **Duração**       | 14 dias        |
-| **Líder**         | [Raffael Ferreira](#) |
 
 ## História planejada do Sprint
 
