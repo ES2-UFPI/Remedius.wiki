@@ -9,6 +9,8 @@ Video-tutoriais disponíveis sobre cada uma das tecnologias implementadas.
 
 [Java e SpringBoot](https://youtu.be/GwAwdTMwyTI), por Carlos Daniel.
 
+[NativeWind](https://youtu.be/K6SipmYKCX4), Por Averinaldo Júnior.
+
 # Páginas
 Referentes às versões por escrito dos tutoriais desenvolvidos.
 
