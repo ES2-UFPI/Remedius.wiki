@@ -19,3 +19,5 @@ Referentes às versões por escrito dos tutoriais desenvolvidos.
 [Java e SpringBoot](https://github.com/ES2-UFPI/Remedius/wiki/Java-e-SpringBoot-%7C-Ambiente-de-desenvolvimento-e-exemplifica%C3%A7%C3%A3o-pr%C3%A1tica), por Carlos Daniel
 
 [Firebase Cloud Message](https://github.com/ES2-UFPI/Remedius/wiki/Firebase-Cloud-Message), por Luís Enilton
+
+[NativeWind](https://github.com/ES2-UFPI/Remedius/wiki/NativeWind-%7C-Ambiente-de-desenvolvimento-e-exemplifica%C3%A7%C3%A3o-pr%C3%A1tica), por Averinaldo Júnior
