@@ -25,7 +25,7 @@
 | **PB-1: Cadastro de Uso de Medicações** | Validar Dados de Entrada                                      | [#3](https://github.com/ES2-UFPI/Remedius/issues/3) | 3      |                           | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Integração com Backend para Salvar Dados                     | [#5](https://github.com/ES2-UFPI/Remedius/issues/5) | 5      |                           | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Implementar Mensagens de Confirmação                         | [#7](https://github.com/ES2-UFPI/Remedius/issues/6) | 2      |                           | [ ]        |
-| **PB-2: Controle de Medicações**  | Criar Interface de Visualização de Medicações                | [#4](https://github.com/ES2-UFPI/Remedius/issues/4) | 7      |                           | [ ]        |
+| **PB-2: Controle de Medicações**  | Criar Interface de Visualização de Medicações no React Native (Front-end)                 | [#4](https://github.com/ES2-UFPI/Remedius/issues/4) | 7      |[Raffael](https://github.com/raffaelfernandes)| [ ]        |
 | **PB-2: Controle de Medicações**  | Registrar Dados de Uso de Medicações                         | [#6](https://github.com/ES2-UFPI/Remedius/issues/6) | 3      |                           | [ ]        |
 | **PB-2: Controle de Medicações**  | Salvar Controle no Backend                                   | [#8](https://github.com/ES2-UFPI/Remedius/issues/8) | 7      |                           | [ ]        |
 | **PB-3: Notificações e Alarmes**  | Configurar Firebase Cloud Messaging (FCM)                    | [#9](https://github.com/ES2-UFPI/Remedius/issues/9) | 6      | [Luis Enilton](https://github.com/LuisEnilton) | [ ] |
