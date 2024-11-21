@@ -6,7 +6,7 @@
 |------------------|----------------|
 | **Data de início** | 14/11/2024    |
 | **Data de término**| 28/11/2024    |
-| **Total de pontos**| 133            |
+| **Total de pontos**| 137            |
 | **Duração**       | 14 dias        |
 | **Líder**         | [Raffael Ferreira](#) |
 
