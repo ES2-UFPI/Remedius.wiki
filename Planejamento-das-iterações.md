@@ -6,7 +6,7 @@
 |------------------|----------------|
 | **Data de início** | 14/11/2024    |
 | **Data de término**| 28/11/2024    |
-| **Total de pontos**| 141            |
+| **Total de pontos**| 146            |
 | **Duração**       | 14 dias        |
 | **Líder**         | [Raffael Ferreira](#) |
 
@@ -21,11 +21,12 @@
 | **PB-1: Cadastro de Uso de Medicações** | Configuração de ambiente para execução do framework NativeWind                    | [#25](https://github.com/ES2-UFPI/Remedius/issues/25) | 1      |[Averinaldo](https://github.com/AveiaPodre)| [X]        |
 | **PB-1: Cadastro de Uso de Medicações** | Criar classes de usuário e relações com medicamentos (Back-end)                    | [#27](https://github.com/ES2-UFPI/Remedius/issues/27) | 5      |[Carlos](https://github.com/carlos-dani-dev) e [Émery](https://github.com/emerymoriconi)| [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Criar protótipo de tela para Listagem de Medicações no Figma (Front-end)                    | [#31](https://github.com/ES2-UFPI/Remedius/issues/31) | 3      |[Raffael](https://github.com/raffaelfernandes)| [X]        |
-| **PB-1: Cadastro de Uso de Medicações** | Criar Interface de Cadastro de Medicações                    | [#2](https://github.com/ES2-UFPI/Remedius/issues/2) | 5      |  [Averinaldo](https://github.com/AveiaPodre)                         | [ ]        |
+| **PB-1: Cadastro de Uso de Medicações** | Criar protótipo de tela de Cadastro de Medicações no Figma (Front-end)                    | [#33](https://github.com/ES2-UFPI/Remedius/issues/33) | 3      |[Raffael](https://github.com/raffaelfernandes)| [ ]        |
+| **PB-1: Cadastro de Uso de Medicações** | Criar Interface de Cadastro de Medicações no React Native          | [#2](https://github.com/ES2-UFPI/Remedius/issues/2) | 7      |  [Raffael](https://github.com/raffaelfernandes)                         | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Validar Dados de Entrada                                      | [#3](https://github.com/ES2-UFPI/Remedius/issues/3) | 3      |                           | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Integração com Backend para Salvar Dados                     | [#5](https://github.com/ES2-UFPI/Remedius/issues/5) | 5      |                           | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Implementar Mensagens de Confirmação                         | [#7](https://github.com/ES2-UFPI/Remedius/issues/6) | 2      |                           | [ ]        |
-| **PB-2: Controle de Medicações**  | Criar Interface de Visualização de Medicações no React Native (Front-end)                 | [#4](https://github.com/ES2-UFPI/Remedius/issues/4) | 7      |[Raffael](https://github.com/raffaelfernandes)| [ ]        |
+| **PB-2: Controle de Medicações**  | Criar Interface de Visualização de Medicações no React Native (Front-end)                 | [#4](https://github.com/ES2-UFPI/Remedius/issues/4) | 7      |[Raffael](https://github.com/raffaelfernandes)| [X]        |
 | **PB-2: Controle de Medicações**  | Registrar Dados de Uso de Medicações                         | [#6](https://github.com/ES2-UFPI/Remedius/issues/6) | 3      |                           | [ ]        |
 | **PB-2: Controle de Medicações**  | Salvar Controle no Backend                                   | [#8](https://github.com/ES2-UFPI/Remedius/issues/8) | 7      |                           | [ ]        |
 | **PB-3: Notificações e Alarmes**  | Configurar Firebase Cloud Messaging (FCM)                    | [#9](https://github.com/ES2-UFPI/Remedius/issues/9) | 6      | [Luis Enilton](https://github.com/LuisEnilton) | [ ] |
