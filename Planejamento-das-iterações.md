@@ -6,7 +6,7 @@
 |------------------|----------------|
 | **Data de início** | 14/11/2024    |
 | **Data de término**| 28/11/2024    |
-| **Total de pontos**| 146            |
+| **Total de pontos**| 149            |
 | **Duração**       | 14 dias        |
 | **Líder**         | [Raffael Ferreira](#) |
 
@@ -33,7 +33,8 @@
 | **PB-3: Notificações e Alarmes**  | Definir Lógica de Agendamento de Notificações                | [#10](https://github.com/ES2-UFPI/Remedius/issues/10) | 11     |                           | [ ]        |
 | **PB-3: Notificações e Alarmes**  | Criar Notificações de Estoque Baixo                          | [#12](https://github.com/ES2-UFPI/Remedius/issues/12) | 8      |                           | [ ]        |
 | **PB-3: Notificações e Alarmes**  | Testar Notificações em Dispositivos                          | [#14](https://github.com/ES2-UFPI/Remedius/issues/14) | 13     |                           | [ ]        |
-| **PB-4: Listagem de Uso das Medicações** | Criar Interface de Histórico de Uso das Medicações           | [#11](https://github.com/ES2-UFPI/Remedius/issues/11) | 6      |                           | [ ]        |
+| **PB-1: Cadastro de Uso de Medicações** | Criar protótipo de tela de Histórico de Medicações no Figma (Front-end)                    | [#34](https://github.com/ES2-UFPI/Remedius/issues/34) | 3      |                 | [ ]        |
+| **PB-4: Listagem de Uso das Medicações** | Criar Interface de Histórico de Uso das Medicações no React Native (Front-end)           | [#11](https://github.com/ES2-UFPI/Remedius/issues/11) | 6      |                           | [ ]        |
 | **PB-4: Listagem de Uso das Medicações** | Implementar Filtros para Exibição do Histórico               | [#13](https://github.com/ES2-UFPI/Remedius/issues/13) | 9      |                           | [ ]        |
 | **PB-4: Listagem de Uso das Medicações** | Conectar ao Backend para Obter Dados de Uso                  | [#15](https://github.com/ES2-UFPI/Remedius/issues/15) | 9      |                           | [ ]        |
 | **PB-4: Listagem de Uso das Medicações** | Formatar Dados para Exibição                                 | [#17](https://github.com/ES2-UFPI/Remedius/issues/17) | 5      |                           | [ ]        |
