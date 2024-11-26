@@ -6,7 +6,7 @@
 |------------------|----------------|
 | **Data de início** | 14/11/2024    |
 | **Data de término**| 28/11/2024    |
-| **Total de pontos**| 149            |
+| **Total de pontos**| 150            |
 | **Duração**       | 14 dias        |
 | **Líder**         | [Raffael Ferreira](#) |
 
@@ -24,7 +24,7 @@
 | **PB-1: Cadastro de Uso de Medicações** | Criar protótipo de tela de Cadastro de Medicações no Figma (Front-end)                    | [#33](https://github.com/ES2-UFPI/Remedius/issues/33) | 3      |[Raffael](https://github.com/raffaelfernandes)| [X]        |
 | **PB-1: Cadastro de Uso de Medicações** | Criar Interface de Cadastro de Medicações no React Native          | [#2](https://github.com/ES2-UFPI/Remedius/issues/2) | 7      |  [Raffael](https://github.com/raffaelfernandes)                         | [X]        |
 | **PB-1: Cadastro de Uso de Medicações** | Validar Dados de Entrada                                      | [#3](https://github.com/ES2-UFPI/Remedius/issues/3) | 3      |                           | [ ]        |
-| **PB-1: Cadastro de Uso de Medicações** | Integração com Backend para Salvar Dados                     | [#5](https://github.com/ES2-UFPI/Remedius/issues/5) | 5      |                           | [ ]        |
+| **PB-1: Cadastro de Uso de Medicações** | Integração com Backend para Salvar Dados                     | [#5](https://github.com/ES2-UFPI/Remedius/issues/5) | 8      |                           | [ ]        |
 | **PB-1: Cadastro de Uso de Medicações** | Implementar Mensagens de Confirmação                         | [#7](https://github.com/ES2-UFPI/Remedius/issues/6) | 2      |                           | [ ]        |
 | **PB-2: Controle de Medicações**  | Criar Interface de Visualização de Medicações no React Native (Front-end)                 | [#4](https://github.com/ES2-UFPI/Remedius/issues/4) | 7      |[Raffael](https://github.com/raffaelfernandes)| [X]        |
 | **PB-2: Controle de Medicações**  | Registrar Dados de Uso de Medicações                         | [#6](https://github.com/ES2-UFPI/Remedius/issues/6) | 3      |                           | [ ]        |
@@ -38,7 +38,7 @@
 | **PB-4: Listagem de Uso das Medicações** | Implementar Filtros para Exibição do Histórico               | [#13](https://github.com/ES2-UFPI/Remedius/issues/13) | 9      |                           | [ ]        |
 | **PB-4: Listagem de Uso das Medicações** | Conectar ao Backend para Obter Dados de Uso                  | [#15](https://github.com/ES2-UFPI/Remedius/issues/15) | 9      |                           | [ ]        |
 | **PB-4: Listagem de Uso das Medicações** | Formatar Dados para Exibição                                 | [#17](https://github.com/ES2-UFPI/Remedius/issues/17) | 5      |                           | [ ]        |
-| **PB-5: Alteração e Manutenção de Medicações** | Criar Tela de Edição de Medicações                           | [#16](https://github.com/ES2-UFPI/Remedius/issues/16) | 8      |                           | [ ]        |
+| **PB-5: Alteração e Manutenção de Medicações** | Criar Tela de Edição de Medicações                           | [#16](https://github.com/ES2-UFPI/Remedius/issues/16) | 6      |                           | [ ]        |
 | **PB-5: Alteração e Manutenção de Medicações** | Implementar Função para Atualizar Dados                      | [#18](https://github.com/ES2-UFPI/Remedius/issues/18) | 6      |                           | [ ]        |
 | **PB-5: Alteração e Manutenção de Medicações** | Adicionar Opção de Exclusão de Medicação                     | [#19](https://github.com/ES2-UFPI/Remedius/issues/19) | 4      |                           | [ ]        |
 | **PB-5: Alteração e Manutenção de Medicações** | Testar Fluxo Completo de Edição e Remoção                    | [#20](https://github.com/ES2-UFPI/Remedius/issues/20) | 4      |                           | [ ]        |
