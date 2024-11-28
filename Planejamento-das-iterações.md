@@ -42,3 +42,13 @@
 | **PB-5: Alteração e Manutenção de Medicações** | Implementar Função para Atualizar Dados                      | [#18](https://github.com/ES2-UFPI/Remedius/issues/18) | 6      |                           | [ ]        |
 | **PB-5: Alteração e Manutenção de Medicações** | Adicionar Opção de Exclusão de Medicação                     | [#19](https://github.com/ES2-UFPI/Remedius/issues/19) | 4      |                           | [ ]        |
 | **PB-5: Alteração e Manutenção de Medicações** | Testar Fluxo Completo de Edição e Remoção                    | [#20](https://github.com/ES2-UFPI/Remedius/issues/20) | 4      |                           | [ ]        |
+
+## Avaliação de Desempenho
+
+| Membro                   | Desempenho                                              | Avaliação            |
+|--------------------------|---------------------------------------------------------|----------------------|
+|[Averinaldo](https://github.com/AveiaPodre)                   | Executou com êxito suas atividades.                                              | 1.0            |
+| [Carlos](https://github.com/carlos-dani-dev)                   | Executou com êxito suas atividades.                                              | 1.0            |
+| [Émery](https://github.com/emerymoriconi)                   | Executou com êxito suas atividades.                                              | 1.0            |
+| [Luis Enilton](https://github.com/LuisEnilton)                   | Executou com êxito suas atividades.                                              | 1.0            |
+| [Raffael](https://github.com/raffaelfernandes)                   | Executou com êxito suas atividades.                                              | 1.0            |
