@@ -10,20 +10,20 @@
      - Integração com o backend para salvar as medicações inseridas.
    - **Impacto**: Agora, os usuários podem registrar suas medicações e ter esses dados salvos de forma segura e acessível.
 
-### 2. **Notificações e Alarmes**
+### 2. **Listagem de Medicações Cadastradas**
    - **O que foi feito**: 
-     - Configuração do Firebase Cloud Messaging (FCM) para enviar notificações de lembrete sobre medicações.
-   - **Impacto**: Os usuários receberão alertas de notificação sobre quando tomar seus medicamentos, aumentando a adesão ao tratamento.
+     - Criação de tela acessível pelo usuário para listar suas medicações cadastradas e informações referentes à duração do estoque para cada medicação.
+   - **Impacto**: Os usuários poderão visualizar e monitorar o suas medicações cadastradas, promovendo maior controle e organização.
 
-### 3. **Histórico de Medicações**
+### 3. **Landing Page com informações para acompanhamento de medicações**
    - **O que foi feito**: 
-     - Criação do protótipo da tela de histórico de uso de medicações.
-   - **Impacto**: Os usuários poderão visualizar e monitorar o histórico de medicações utilizadas, promovendo maior controle e organização.
+     - Implementação da 'Home Page', que exibe de forma facilitada para o usuário as informações sobre a próxima medicação a ser tomada e também um cronograma de fácil entendimento com todas as medicações futuras.
+   - **Impacto**: Os usuários poderão acompanhar com mais facilidade as próximas medicações a serem tomadas, além de terem uma visualização completa sobre quais medicações deve tomar para cada dia.
 
 ## 🔧 Melhorias
 
 - **Integração Backend-Frontend**:
-  - O frontend foi integrado com o backend para garantir que os dados de medicações sejam salvos corretamente.
+  - O frontend foi integrado com o backend para garantir que os dados de medicações sejam salvos e buscados corretamente.
   - **Impacto**: A experiência do usuário foi aprimorada, permitindo que as informações sejam persistidas e acessadas de maneira fluida.
 
 ## 🐛 Correções
