@@ -59,7 +59,7 @@
 ### Problemas
 - Grooming inadequado das atividades de Product Backlog.
 - Dificuldade na quantificação dos story points para as atividades de Product Backlog.
-- Ocupação excessiva de tempo de trabalho da equipe para aprendizado das tecnologias utilizadas.
+- Ocupação excessiva de tempo de trabalho da equipe com o aprendizado das tecnologias utilizadas.
 
 ### Ações
 - Utilizar experiências da Sprint 1 para melhoria da separação das atividades de Product Backlog.
