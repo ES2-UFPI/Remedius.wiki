@@ -54,6 +54,20 @@
 | [Luis Enilton](https://github.com/LuisEnilton)                   | Executou com êxito suas atividades relacionadas ao back-end e integração de componentes da aplicação.                                              | 1.0            |
 | [Raffael](https://github.com/raffaelfernandes)                   | Executou com êxito suas atividades relacionadas ao front-end e integração de componentes da aplicação.                                              | 1.0            |
 
+## Sprint Review
+
+### O que foi planejado
+- Cadastro de Medicações
+- Controle de Uso de Medicações
+- Notificações e Alarmes para Medicações
+- Listagem de Uso de Medicações Cadastradas
+- Alteração e Manutenção de Medicações
+
+### O que foi implementado
+- Cadastro de Medicações
+- Listagem de Uso de Medicações Cadastradas
+- Landing Page com informações para acompanhamento de medicações
+
 ## Sprint Retrospective
 
 ### Problemas
