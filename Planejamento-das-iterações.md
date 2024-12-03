@@ -53,3 +53,15 @@
 | [Émery](https://github.com/emerymoriconi)                   | Executou com êxito suas atividades relacionadas ao back-end da aplicação.                                              | 1.0            |
 | [Luis Enilton](https://github.com/LuisEnilton)                   | Executou com êxito suas atividades relacionadas ao back-end e integração de componentes da aplicação.                                              | 1.0            |
 | [Raffael](https://github.com/raffaelfernandes)                   | Executou com êxito suas atividades relacionadas ao front-end e integração de componentes da aplicação.                                              | 1.0            |
+
+## Sprint Retrospective
+
+### Problemas
+- Grooming inadequado das atividades de Product Backlog.
+- Dificuldade na quantificação dos story points para as atividades de Product Backlog.
+- Ocupação excessiva de tempo de trabalho da equipe para aprendizado das tecnologias utilizadas.
+
+### Ações
+- Utilizar experiências da Sprint 1 para melhoria da separação das atividades de Product Backlog.
+- Utilizar experiências da Sprint 1 para melhoria da quantificação dos story points para as atividades de Product Backlog.
+- Realizar um estudo direcionado para atendimento das necessidades da aplicação de fato.
