@@ -79,3 +79,24 @@
 - Utilizar experiências da Sprint 1 para melhoria da separação das atividades de Product Backlog.
 - Utilizar experiências da Sprint 1 para melhoria da quantificação dos story points para as atividades de Product Backlog.
 - Realizar um estudo direcionado para atendimento das necessidades da aplicação de fato.
+
+
+# Sprint 2
+
+## Informações do Sprint
+
+| Descrição       | Valor          |
+|------------------|----------------|
+| **Data de início** | 09/12/2024    |
+| **Data de término**| 23/12/2024    |
+| **Total de pontos**| xxx            |
+| **Duração**       | 14 dias        |
+| **Líder**         | [Carlos Daniel](#https://github.com/carlos-dani-dev) |
+
+## História planejada do Sprint
+
+## Avaliação de Desempenho
+
+## Sprint Review
+
+## Sprint Retrospective
