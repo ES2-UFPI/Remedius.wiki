@@ -91,7 +91,7 @@
 | **Data de término**| 23/12/2024    |
 | **Total de pontos**| xxx            |
 | **Duração**       | 14 dias        |
-| **Líder**         | [Carlos Daniel](#https://github.com/carlos-dani-dev) |
+| **Líder**         | [Carlos Daniel](https://github.com/carlos-dani-dev) |
 
 ## História planejada do Sprint
 
