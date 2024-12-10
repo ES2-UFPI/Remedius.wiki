@@ -89,7 +89,7 @@
 |------------------|----------------|
 | **Data de início** | 09/12/2024    |
 | **Data de término**| 23/12/2024    |
-| **Total de pontos**| xxx            |
+| **Total de pontos**| 84            |
 | **Duração**       | 14 dias        |
 | **Líder**         | [Carlos Daniel](https://github.com/carlos-dani-dev) |
 
