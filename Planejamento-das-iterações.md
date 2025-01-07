@@ -132,3 +132,11 @@
 ## Sprint Retrospective
 
 ## Testes
+
+| Descrição do Teste       | Desenvolvedor              | Teste            |         Issue relacionada    |
+|--------------------------|----------------------|----------------------|-------------------|
+|                          | [Émery](https://github.com/emerymoriconi)        |                   |                           |
+|                          |  [Raffael](https://github.com/raffaelfernandes)   |                  |                           |
+|                          |  [Luis Enilton](https://github.com/LuisEnilton)    |                 |                           |
+|                          |   [Carlos](https://github.com/carlos-dani-dev)    |                  |                           |
+|                          |     [Averinaldo](https://github.com/AveiaPodre)    |                 |                           |
