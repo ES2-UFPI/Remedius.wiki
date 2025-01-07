@@ -96,9 +96,9 @@
 ## História planejada do Sprint
 | Backlog Item                             | Atividade                                                                                     | Issues                                            | Pontos | Responsável | Finalizada |
 |------------------------------------------|-----------------------------------------------------------------------------------------------|--------------------------------------------------|--------|-------------|------------|
-| **PB-6: Atualização de Rotinas de Medicação** | Criar classe e/ou métodos do Controller de atualização de dosagens e horários no banco de dados                                                               | [#43](https://github.com/ES2-UFPI/Remedius/issues/43) | 3      |             | [ ]        |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar classe e/ou métodos do Service de atualização de dosagens e horários no banco de dados                                                                  | [#45](https://github.com/ES2-UFPI/Remedius/issues/45) | 5      |             | [ ]        |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar classe e/ou métodos do Repository de atualização de dosagens e horários no banco de dados                                                               | [#49](https://github.com/ES2-UFPI/Remedius/issues/49) | 2      |             | [ ]        |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar classe e/ou métodos do Controller de atualização de dosagens e horários no banco de dados                                                               | [#43](https://github.com/ES2-UFPI/Remedius/issues/43) | 3      |     [Émery](https://github.com/emerymoriconi)       | [X]        |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar classe e/ou métodos do Service de atualização de dosagens e horários no banco de dados                                                                  | [#45](https://github.com/ES2-UFPI/Remedius/issues/45) | 5      |     [Émery](https://github.com/emerymoriconi)       | [X]        |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar classe e/ou métodos do Repository de atualização de dosagens e horários no banco de dados                                                               | [#49](https://github.com/ES2-UFPI/Remedius/issues/49) | 2      |     [Émery](https://github.com/emerymoriconi)       | [X]        |
 | **PB-6: Atualização de Rotinas de Medicação** | Criação de protótipo de tela para controle de uso de medicações                                                                             | [#54](https://github.com/ES2-UFPI/Remedius/issues/54) | 3      |             | [ ]        |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar interface de usuário para controle de uso de medicações                                                                         | [#57](https://github.com/ES2-UFPI/Remedius/issues/57) | 8      |             | [ ]        |
 | **PB-6: Atualização de Rotinas de Medicação** | Validar dados de entrada (ex.: horário válido, dosagem permitida)                                                                      | [#59](https://github.com/ES2-UFPI/Remedius/issues/59) | 3      |             | [ ]        |
@@ -117,6 +117,15 @@
 
 
 ## Avaliação de Desempenho
+
+
+| Membro                   | Desempenho                                              | Avaliação            |
+|--------------------------|---------------------------------------------------------|----------------------|
+|[Averinaldo](https://github.com/AveiaPodre)                   | Executou com êxito suas atividades relacionadas ao front-end da aplicação.                                              | 1.0            |
+| [Carlos](https://github.com/carlos-dani-dev)                   | Executou com êxito suas atividades relacionadas ao back-end da aplicação.                                              | 1.0            |
+| [Émery](https://github.com/emerymoriconi)                   | Executou com êxito suas atividades relacionadas ao back-end da aplicação.                                              | 1.0            |
+| [Luis Enilton](https://github.com/LuisEnilton)                   | Executou com êxito suas atividades relacionadas ao back-end e integração de componentes da aplicação.                                              | 1.0            |
+| [Raffael](https://github.com/raffaelfernandes)                   | Executou com êxito suas atividades relacionadas ao front-end e integração de componentes da aplicação.                                              | 1.0            |
 
 ## Sprint Review
 
