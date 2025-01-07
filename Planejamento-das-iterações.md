@@ -129,7 +129,27 @@
 
 ## Sprint Review
 
+### O que foi planejado
+- Ajuste de dosagens e horários de medicamentos
+- Listagem dos estoques de medicamentos
+- Cálculo de duração estimada de um medicamento para um usuário com base em seu uso
+- Atualização da Landing Page com informações para acompanhamento e alteração de medicações
+
+### O que foi implementado
+- Ajuste de dosagens e horários de medicamentos
+- Listagem dos estoques de medicamentos
+- Cálculo de duração estimada de um medicamento para um usuário com base em seu uso
+- Atualização da Landing Page com informações para acompanhamento e alteração de medicações
+
 ## Sprint Retrospective
+
+### Problemas
+- Dificuldade no planejamento dos testes e desenvolvimento TDD
+- Ocupação excessiva de tempo de trabalho da equipe com o aprendizado das tecnologias utilizadas.
+
+### Ações
+- Realizar um estudo direcionado para atendimento das necessidades da aplicação de fato.
+- Realizar uma avaliação do tempo dedicado a desenvolvimento dos testes durante a Sprint 2
 
 ## Testes
 
