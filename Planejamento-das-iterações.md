@@ -124,7 +124,7 @@
 |[Averinaldo](https://github.com/AveiaPodre)                   | Executou com êxito suas atividades relacionadas ao front-end da aplicação.                                              | 1.0            |
 | [Carlos](https://github.com/carlos-dani-dev)                   | Executou com êxito suas atividades relacionadas ao back-end da aplicação.                                              | 1.0            |
 | [Émery](https://github.com/emerymoriconi)                   | Executou com êxito suas atividades relacionadas ao back-end da aplicação.                                              | 1.0            |
-| [Luis Enilton](https://github.com/LuisEnilton)                   | Executou com êxito suas atividades relacionadas ao back-end e integração de componentes da aplicação.                                              | 1.0            |
+| [Luis Enilton](https://github.com/LuisEnilton)                   | Executou com êxito suas atividades relacionadas ao back-end.                                              | 1.0            |
 | [Raffael](https://github.com/raffaelfernandes)                   | Executou com êxito suas atividades relacionadas ao front-end e integração de componentes da aplicação.                                              | 1.0            |
 
 ## Sprint Review
