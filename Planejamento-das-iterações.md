@@ -135,9 +135,9 @@
 
 | Descrição do Teste       | Desenvolvedor              | Teste            |         Issue relacionada    |
 |--------------------------|----------------------|----------------------|-------------------|
-|   Gerenciamento de estoque de medicamentos.    | [Émery](https://github.com/emerymoriconi)  |   [estoqueUsuarioMedicamentoServiceTest.java](https://github.com/ES2-UFPI/Remedius/pull/75)     |[#71](https://github.com/ES2-UFPI/Remedius/issues/71)            |
-|                          |  [Raffael](https://github.com/raffaelfernandes)   |                  |                           |
+|   Gerenciamento de estoque de medicamentos.    | [Émery](https://github.com/emerymoriconi)  |   [estoqueUsuarioMedicamentoServiceTest.java](https://github.com/ES2-UFPI/Remedius/pull/75)     |[#71](https://github.com/ES2-UFPI/Remedius/issues/71)            
+| Testes de Exibição de Estoque        |  [Raffael](https://github.com/raffaelfernandes)   |          [Inventory.test.tsx](https://github.com/ES2-UFPI/Remedius/pull/68/commits/4721987e281c1dcb80e06826e747c5ceffa43baf)    |             [#56](https://github.com/ES2-UFPI/Remedius/issues/56)              |
 |                          |  [Luis Enilton](https://github.com/LuisEnilton)    |                 |                           |
 |                          |   [Carlos](https://github.com/carlos-dani-dev)    |                  |                           |
 |                          |     [Averinaldo](https://github.com/AveiaPodre)    |                 |                           |
-|                          |  [Raffael](https://github.com/raffaelfernandes)   |                  |                           |
+| Testes de Validação de Dados de Cadastro    |  [Raffael](https://github.com/raffaelfernandes)   |          [RegisterMedication.test.tsx](https://github.com/ES2-UFPI/Remedius/pull/76/commits/17e24d39ecc126b9b291d6b166bcca89af52e3fe)        |      [#59](https://github.com/ES2-UFPI/Remedius/issues/59)            |
