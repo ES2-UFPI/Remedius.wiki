@@ -135,8 +135,9 @@
 
 | Descrição do Teste       | Desenvolvedor              | Teste            |         Issue relacionada    |
 |--------------------------|----------------------|----------------------|-------------------|
-|                          | [Émery](https://github.com/emerymoriconi)        |                   |                           |
+|   Gerenciamento de estoque de medicamentos.    | [Émery](https://github.com/emerymoriconi)  |   [estoqueUsuarioMedicamentoServiceTest.java](https://github.com/ES2-UFPI/Remedius/pull/75)     |[#71](https://github.com/ES2-UFPI/Remedius/issues/71)            |
 |                          |  [Raffael](https://github.com/raffaelfernandes)   |                  |                           |
 |                          |  [Luis Enilton](https://github.com/LuisEnilton)    |                 |                           |
 |                          |   [Carlos](https://github.com/carlos-dani-dev)    |                  |                           |
 |                          |     [Averinaldo](https://github.com/AveiaPodre)    |                 |                           |
+|                          |  [Raffael](https://github.com/raffaelfernandes)   |                  |                           |
