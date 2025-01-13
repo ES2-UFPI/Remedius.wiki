@@ -161,7 +161,7 @@
 |Teste do cálculo da duração estimada do medicamento|   [Carlos](https://github.com/carlos-dani-dev)    |   [estoqueUsuarioMedicamentoServiceDuracaoEstimadaTest.java](https://github.com/ES2-UFPI/Remedius/commit/3dab48cf7dfad287d02e90a7eacf79e9e8b56b47)      |[#77](https://github.com/ES2-UFPI/Remedius/issues/77)|
 | Testes de Validação de Dados de Cadastro    |  [Averinaldo](https://github.com/AveiaPodre) e [Raffael](https://github.com/raffaelfernandes)   |          [RegisterMedication.test.tsx](https://github.com/ES2-UFPI/Remedius/pull/76/commits/17e24d39ecc126b9b291d6b166bcca89af52e3fe)        |      [#59](https://github.com/ES2-UFPI/Remedius/issues/59)            |
 
-# Sprint 2
+# Sprint 3
 
 ## Informações do Sprint
 
@@ -178,34 +178,33 @@
 
 | Backlog Item                   | Atividade                                                     | Issues | Pontos | Responsável | Finalizada |
 |--------------------------------|---------------------------------------------------------------|---------|---------|-------------|------------|
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Controller Evento | | 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Service Evento | | 5 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Repository Evento | | 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Lógica de criação automática do evento com base na data inicial, frequência e duração do tratamento | | 5 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Lógica de marcar evento como concluído ou rejeitado no front | | 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Atualização do estoque a partir da marcação de evento no back | | 5 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Adicionar validações na interface (ex.: seletores de horário e mensagens de erro) | | 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar um endpoint que retorna eventos de medicação atrasados pro usuário | | 5 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Modificar o calendário para ser preenchido com eventos que vem do back | | 5 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Adicionar funcionalidade medicações recentes na tela principal, Medicamentos esquecidos | | 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Controller Evento |[#90](https://github.com/ES2-UFPI/Remedius/issues/90) | 3 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Service Evento | [#91](https://github.com/ES2-UFPI/Remedius/issues/91)| 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Repository Evento | [#93](https://github.com/ES2-UFPI/Remedius/issues/93)| 3 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Lógica de criação automática do evento com base na data inicial, frequência e duração do tratamento | [#95](https://github.com/ES2-UFPI/Remedius/issues/95)| 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Lógica de marcar evento como concluído ou rejeitado no front | [#97](https://github.com/ES2-UFPI/Remedius/issues/97)| 3 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Atualização do estoque a partir da marcação de evento no back | [#98](https://github.com/ES2-UFPI/Remedius/issues/98) | 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Adicionar validações na interface (ex.: seletores de horário e mensagens de erro) | [#99](https://github.com/ES2-UFPI/Remedius/issues/99)| 3 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar um endpoint que retorna eventos de medicação atrasados pro usuário | [#100](https://github.com/ES2-UFPI/Remedius/issues/100)| 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Modificar o calendário para ser preenchido com eventos que vem do back | [#101](https://github.com/ES2-UFPI/Remedius/issues/101)| 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Adicionar funcionalidade medicações recentes na tela principal, Medicamentos esquecidos |[#102](https://github.com/ES2-UFPI/Remedius/issues/102) | 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de estoque | | | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de estoque | | 5 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Integrar Tela para edição de estoque com Backend | | | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de medicamento | | 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de medicamento | | 5 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Integrar Tela para edição de medicamento com Backend | | 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Padrão de projeto e Refactoring | | | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar Relacao UsuarioMedicamento para ser única | | 2 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Controller UsuarioMedicamentoTratamento | | 2 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Service UsuarioMedicamentoTratamento | | 5 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Repository UsuarioMedicamentoTratamento | | 3 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar frequencia para inteiro (Horas), em algum lugar | | 2 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Controller UsuarioMedicamentoEstoque | | 3 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Service UsuarioMedicamentoEstoque | | 3 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Repository UsuarioMedicamentoEstoque | | 2 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Duração Estimada não é um atributo, mas é calculado automaticamente | | | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato dos endpoints no Backend para tratamento | | 5 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato dos endpoints no Backend para estoque | | 5 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato das requisições no Frontend para tratamento | | 3 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato das requisições no Frontend para estoque | | 3 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Adicionar campo duração na tela de cadastro de medicação | | 3 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de estoque | [#103](https://github.com/ES2-UFPI/Remedius/issues/103)| 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Integrar Tela para edição de estoque com Backend |[#100](https://github.com/ES2-UFPI/Remedius/issues/100) | | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de medicamento |[#104](https://github.com/ES2-UFPI/Remedius/issues/104) | 3 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de medicamento | [#105](https://github.com/ES2-UFPI/Remedius/issues/105)| 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Integrar Tela para edição de medicamento com Backend |[#115](https://github.com/ES2-UFPI/Remedius/issues/115) | 3 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar Relacao UsuarioMedicamento para ser única |[#89](https://github.com/ES2-UFPI/Remedius/issues/89) | 2 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Controller UsuarioMedicamentoTratamento |[#92](https://github.com/ES2-UFPI/Remedius/issues/92) | 2 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Service UsuarioMedicamentoTratamento |[94](https://github.com/ES2-UFPI/Remedius/issues94) | 5 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Repository UsuarioMedicamentoTratamento | [#96](https://github.com/ES2-UFPI/Remedius/issues/96)| 3 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar frequencia para inteiro (Horas), em algum lugar |[#106](https://github.com/ES2-UFPI/Remedius/issues/106) | 2 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Controller UsuarioMedicamentoEstoque | [#107](https://github.com/ES2-UFPI/Remedius/issues/107)| 3 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Service UsuarioMedicamentoEstoque | [#108](https://github.com/ES2-UFPI/Remedius/issues/108)| 3 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Repository UsuarioMedicamentoEstoque | [#109](https://github.com/ES2-UFPI/Remedius/issues/109) | 2 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Duração Estimada não é um atributo, mas é calculado automaticamente | [#110](https://github.com/ES2-UFPI/Remedius/issues/110)| | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato dos endpoints no Backend para tratamento | [#111](https://github.com/ES2-UFPI/Remedius/issues/111)| 5 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato dos endpoints no Backend para estoque | [#112](https://github.com/ES2-UFPI/Remedius/issues/112)| 5 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato das requisições no Frontend para tratamento | [#113](https://github.com/ES2-UFPI/Remedius/issues/113)| 3 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato das requisições no Frontend para estoque | [#114](https://github.com/ES2-UFPI/Remedius/issues/114)| 3 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Adicionar campo duração na tela de cadastro de medicação | [#116](https://github.com/ES2-UFPI/Remedius/issues/116)| 3 | | |
