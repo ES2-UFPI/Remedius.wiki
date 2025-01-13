@@ -8,7 +8,7 @@
 | **Data de término**| 28/11/2024    |
 | **Total de pontos**| 150            |
 | **Duração**       | 14 dias        |
-| **Líder**         | [Raffael Ferreira](#) |
+| **Líder**         | [Raffael Ferreira](https://github.com/raffaelfernandes) |
 
 
 ## História planejada do Sprint
@@ -171,7 +171,7 @@
 | **Data de término**| 21/01/2025    |
 | **Total de pontos**|             |
 | **Duração**       | 7 dias        |
-| **Líder**         | [Luis Enilton](#) |
+| **Líder**         | [Luis Enilton](https://github.com/LuisEnilton) |
 
 
 ## História planejada do Sprint
