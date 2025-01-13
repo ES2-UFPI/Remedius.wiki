@@ -175,3 +175,37 @@
 
 
 ## História planejada do Sprint
+
+| Backlog Item                   | Atividade                                                     | Issues | Pontos | Responsável | Finalizada |
+|--------------------------------|---------------------------------------------------------------|---------|---------|-------------|------------|
+| **6. Atualização de Rotinas de Medicação** | Criar Controller Evento | | 3 | | |
+| **6. Atualização de Rotinas de Medicação** | Criar Service Evento | | 5 | | |
+| **6. Atualização de Rotinas de Medicação** | Criar Repository Evento | | 3 | | |
+| **6. Atualização de Rotinas de Medicação** | Lógica de criação automática do evento com base na data inicial, frequência e duração do tratamento | | 5 | | |
+| **6. Atualização de Rotinas de Medicação** | Lógica de marcar evento como concluído ou rejeitado no front | | 3 | | |
+| **6. Atualização de Rotinas de Medicação** | Atualização do estoque a partir da marcação de evento no back | | 5 | | |
+| **6. Atualização de Rotinas de Medicação** | Adicionar validações na interface (ex.: seletores de horário e mensagens de erro) | | 3 | | |
+| **6. Atualização de Rotinas de Medicação** | Criar um endpoint que retorna eventos de medicação atrasados pro usuário | | 5 | | |
+| **6. Atualização de Rotinas de Medicação** | Modificar o calendário para ser preenchido com eventos que vem do back | | 5 | | |
+| **6. Atualização de Rotinas de Medicação** | Adicionar funcionalidade medicações recentes na tela principal, Medicamentos esquecidos | | 5 | | |
+| **6. Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de estoque | | | | |
+| **6. Atualização de Rotinas de Medicação** | Criar Tela para edição de estoque | | 5 | | |
+| **6. Atualização de Rotinas de Medicação** | Integrar Tela para edição de estoque com Backend | | | | |
+| **6. Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de medicamento | | 3 | | |
+| **6. Atualização de Rotinas de Medicação** | Criar Tela para edição de medicamento | | 5 | | |
+| **6. Atualização de Rotinas de Medicação** | Integrar Tela para edição de medicamento com Backend | | 3 | | |
+| **6. Atualização de Rotinas de Medicação** | Padrão de projeto e Refactoring | | | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar Relacao UsuarioMedicamento para ser única | | 2 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Controller UsuarioMedicamentoTratamento | | 2 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Service UsuarioMedicamentoTratamento | | 5 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Repository UsuarioMedicamentoTratamento | | 3 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar frequencia para inteiro (Horas), em algum lugar | | 2 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Controller UsuarioMedicamentoEstoque | | 3 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Service UsuarioMedicamentoEstoque | | 3 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar ou modificar Repository UsuarioMedicamentoEstoque | | 2 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Duração Estimada não é um atributo, mas é calculado automaticamente | | | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato dos endpoints no Backend para tratamento | | 5 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato dos endpoints no Backend para estoque | | 5 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato das requisições no Frontend para tratamento | | 3 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato das requisições no Frontend para estoque | | 3 | | |
+| **7. Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Adicionar campo duração na tela de cadastro de medicação | | 3 | | |
