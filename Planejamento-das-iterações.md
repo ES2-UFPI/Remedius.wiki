@@ -160,3 +160,18 @@
 |            CRUD de UsuarioMedicamento              |  [Luis Enilton](https://github.com/LuisEnilton)    |       https://github.com/ES2-UFPI/Remedius/pull/70          |    [#65](https://github.com/ES2-UFPI/Remedius/issues/65)                       |
 |Teste do cálculo da duração estimada do medicamento|   [Carlos](https://github.com/carlos-dani-dev)    |   [estoqueUsuarioMedicamentoServiceDuracaoEstimadaTest.java](https://github.com/ES2-UFPI/Remedius/commit/3dab48cf7dfad287d02e90a7eacf79e9e8b56b47)      |[#77](https://github.com/ES2-UFPI/Remedius/issues/77)|
 | Testes de Validação de Dados de Cadastro    |  [Averinaldo](https://github.com/AveiaPodre) e [Raffael](https://github.com/raffaelfernandes)   |          [RegisterMedication.test.tsx](https://github.com/ES2-UFPI/Remedius/pull/76/commits/17e24d39ecc126b9b291d6b166bcca89af52e3fe)        |      [#59](https://github.com/ES2-UFPI/Remedius/issues/59)            |
+
+# Sprint 2
+
+## Informações do Sprint
+
+| Descrição       | Valor          |
+|------------------|----------------|
+| **Data de início** | 14/01/2025    |
+| **Data de término**| 21/01/2025    |
+| **Total de pontos**|             |
+| **Duração**       | 7 dias        |
+| **Líder**         | [Luis Enilton](#) |
+
+
+## História planejada do Sprint
