@@ -194,8 +194,8 @@
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de medicamento |[#104](https://github.com/ES2-UFPI/Remedius/issues/104) | 3 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de medicamento | [#105](https://github.com/ES2-UFPI/Remedius/issues/105)| 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Integrar Tela para edição de medicamento com Backend |[#115](https://github.com/ES2-UFPI/Remedius/issues/115) | 3 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar Relacao UsuarioMedicamento para ser única |[#89](https://github.com/ES2-UFPI/Remedius/issues/89) | 2 | | |
-| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Controller UsuarioMedicamentoTratamento |[#92](https://github.com/ES2-UFPI/Remedius/issues/92) | 2 | | |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar Relacao UsuarioMedicamento para ser única |[#89](https://github.com/ES2-UFPI/Remedius/issues/89) | 2 |[Émery](https://github.com/emerymoriconi) | :white_check_mark: |
+| **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Controller UsuarioMedicamentoTratamento |[#92](https://github.com/ES2-UFPI/Remedius/issues/92) | 2 | |  |
 | **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Service UsuarioMedicamentoTratamento |[94](https://github.com/ES2-UFPI/Remedius/issues94) | 5 | | |
 | **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Criar Repository UsuarioMedicamentoTratamento | [#96](https://github.com/ES2-UFPI/Remedius/issues/96)| 3 | | |
 | **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar frequencia para inteiro (Horas), em algum lugar |[#106](https://github.com/ES2-UFPI/Remedius/issues/106) | 2 | | |
