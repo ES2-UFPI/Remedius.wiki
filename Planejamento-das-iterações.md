@@ -176,8 +176,8 @@
 
 ## História planejada do Sprint
 
-| Backlog    Item                              | Atividade                                           | Issues | Pontos | Responsável | Finalizada |
-|----------------------------------------------|-----------------------------------------------------|---------|---------|-------------|------------|
+| Backlog    Item                                 | Atividade                                           | Issues | Pontos | Responsável | Finalizada|
+|-------------------------------------------------|-----------------------------------------------------|---------|---------|-------------|-------|
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Controller Evento |[#90](https://github.com/ES2-UFPI/Remedius/issues/90) | 3 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Service Evento | [#91](https://github.com/ES2-UFPI/Remedius/issues/91)| 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Repository Evento | [#93](https://github.com/ES2-UFPI/Remedius/issues/93)| 3 | | |
