@@ -249,7 +249,7 @@
 | Novos testes para tela de Estoque e Remoção de testes obsoletos        |  [Raffael](https://github.com/raffaelfernandes)   |          [Inventory.test.tsx](https://github.com/ES2-UFPI/Remedius/pull/140/commits/52a76c1c5b054f2cfab0a61b7a64dcceaee35541)    |             [#136](https://github.com/ES2-UFPI/Remedius/issues/136)              |
 |       |  [Luis Enilton](https://github.com/LuisEnilton)      |   []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)                       |
 |       |   [Carlos](https://github.com/carlos-dani-dev)       |   []()      |[#00](https://github.com/ES2-UFPI/Remedius/issues/00)|
-|       |  [Averinaldo](https://github.com/AveiaPodre)         |    [List.test.tsx](f7c437ebb00468ecf7896cb359823b553f2b5c93)     | [#135](https://github.com/ES2-UFPI/Remedius/issues/135)            |
+|Criar teste para a tela de listagem de medicações |  [Averinaldo](https://github.com/AveiaPodre)         |    [List.test.tsx](f7c437ebb00468ecf7896cb359823b553f2b5c93)     | [#135](https://github.com/ES2-UFPI/Remedius/issues/135)            |
 
 ## Refactoring
 
@@ -259,4 +259,4 @@
 | Extração de métodos de requisição a API da tela de cadastro para uma classe de Serviços        |  [Raffael](https://github.com/raffaelfernandes)   |          [apiServices.ts](https://github.com/ES2-UFPI/Remedius/pull/88/commits/785ad3fcd116a72031860cac891521950c66b8ae)    |             [#87](https://github.com/ES2-UFPI/Remedius/issues/87)              |
 |       |  [Luis Enilton](https://github.com/LuisEnilton)      |   []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)                       |
 |Encapsulamento de buscas em repository para organização do código e evitar repetição de código|   [Carlos](https://github.com/carlos-dani-dev)       |   [UsuarioMedicamentoService.java](https://github.com/ES2-UFPI/Remedius/pull/143/commits/d734d8966a2bc1eea699bb5d2ad0122dc5a94c95)      |[#142](https://github.com/ES2-UFPI/Remedius/issues/142)|
-|       |  [Averinaldo](https://github.com/AveiaPodre)         |    []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)            |
+|   Refatoração da adição de medicações no frontend    |  [Averinaldo](https://github.com/AveiaPodre)         |    [add.tsx](57835a093924610cd125fae902fd5462773b1238)     | [#118](https://github.com/ES2-UFPI/Remedius/issues/118)            |
