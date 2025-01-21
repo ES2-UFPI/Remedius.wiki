@@ -241,10 +241,12 @@
 ### Prototype
 - O padrão de projeto Prototype é utilizado na implementação da classe `MedicationPrototype`, que serve como um modelo para criar e gerenciar objetos de medicação. A classe define todos os campos necessários para representar uma medicação e fornece um método `clone()` que permite criar cópias exatas de um objeto existente. Além disso, a classe oferece métodos setters para cada propriedade, permitindo a modificação individual de campos.
 - No componente React `AddMedication`, o padrão Prototype é aplicado para gerenciar o estado da medicação sendo adicionada. Sempre que uma propriedade da medicação é atualizada, um novo clone do objeto é criado e modificado, garantindo a imutabilidade do estado. Isso proporciona uma maneira flexível e eficiente de criar e manipular objetos de medicação, especialmente útil em formulários complexos onde é necessário manter um estado consistente e permitir atualizações incrementais.
+(Acesso à implementação Prototype)[https://github.com/ES2-UFPI/Remedius/commit/211bc139b46a25812355b3bd65f8f48878de3bb9]
 
 ### Observer
 - O padrão Observer foi implementado no componente de inventário, que lida com Estoques de Medicações. O `StockNotifier` age como o sujeito observável, enquanto o `InventoryManager` é o observador. Quando o estoque de um medicamento é editado, todos os observadores registrados são notificados.
 - A funcionalidade original do código é mantida, mas é adicionada uma camada de abstração que permite uma fácil expansão do sistema de notificações no futuro. Por exemplo, podemos adicionar mais observadores para lidar com diferentes aspectos da atualização de estoque, como atualizar um banco de dados ou enviar notificações para os usuários.
+(Acesso à implementação Observer)[https://github.com/ES2-UFPI/Remedius/commit/4754b2a355bcc7d6bcdf53eb4d086961da0cfd4b]
 
 ## Testes
 
