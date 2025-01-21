@@ -192,7 +192,7 @@
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de estoque | [#103](https://github.com/ES2-UFPI/Remedius/issues/103)| 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Integrar Tela para edição de estoque com Backend |[#100](https://github.com/ES2-UFPI/Remedius/issues/100) | | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de medicamento |[#104](https://github.com/ES2-UFPI/Remedius/issues/104) | 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de medicamento | [#105](https://github.com/ES2-UFPI/Remedius/issues/105)| 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de medicamento | [#105](https://github.com/ES2-UFPI/Remedius/issues/105)| 5 | [Averinaldo](https://github.com/AveiaPodre) | :white_check_mark: |
 | **PB-6: Atualização de Rotinas de Medicação** | Integrar Tela para edição de medicamento com Backend |[#115](https://github.com/ES2-UFPI/Remedius/issues/115) | 3 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Criação de componente para exibir evento de medicação (Frontend) |[#122](https://github.com/ES2-UFPI/Remedius/issues/122) | 4 |[Raffael](https://github.com/raffaelfernandes) |:white_check_mark: |
 | **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudar Relacao UsuarioMedicamento para ser única |[#89](https://github.com/ES2-UFPI/Remedius/issues/89) | 2 |[Émery](https://github.com/emerymoriconi) | :white_check_mark: |
