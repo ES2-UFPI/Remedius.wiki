@@ -208,3 +208,55 @@
 | **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato das requisições no Frontend para tratamento | [#113](https://github.com/ES2-UFPI/Remedius/issues/113)| 3 | | |
 | **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Mudança no formato das requisições no Frontend para estoque | [#114](https://github.com/ES2-UFPI/Remedius/issues/114)| 3 |[Raffael](https://github.com/raffaelfernandes) | :white_check_mark: |
 | **PB-7: Mudar a estrutura das classes no banco de dados e fazer as mudanças necessárias no Back/Front** | Adicionar campo Duração do Tratamento nas telas de Cadastro/Edição (Frontend) | [#116](https://github.com/ES2-UFPI/Remedius/issues/116)| 3 |[Raffael](https://github.com/raffaelfernandes)| :white_check_mark: |
+
+## Avaliação de Desempenho
+
+| Membro                   | Desempenho                                              | Avaliação            |
+|--------------------------|---------------------------------------------------------|----------------------|
+|[Averinaldo](https://github.com/AveiaPodre)                   | Executou com êxito suas atividades relacionadas ao front-end da aplicação.                                              | 1.0            |
+| [Carlos](https://github.com/carlos-dani-dev)                   | Executou com êxito suas atividades relacionadas ao back-end da aplicação.                                              | 1.0            |
+| [Émery](https://github.com/emerymoriconi)                   | Executou com êxito suas atividades relacionadas ao back-end da aplicação.                                              | 1.0            |
+| [Luis Enilton](https://github.com/LuisEnilton)                   | Executou com êxito suas atividades relacionadas ao back-end e integração de componentes da aplicação.                                              | 1.0            |
+| [Raffael](https://github.com/raffaelfernandes)                   | Executou com êxito suas atividades relacionadas ao front-end e integração de componentes da aplicação.                                              | 1.0            |
+
+## Sprint Review
+
+### O que foi planejado
+- 
+
+### O que foi implementado
+- 
+
+## Sprint Retrospective
+
+### Problemas
+- 
+
+### Ações
+- 
+
+## Padrões de Projeto
+### Prototype
+-
+### [...]
+-
+
+## Testes
+
+| Descrição do Teste       | Desenvolvedor              | Teste            |         Issue relacionada    |
+|--------------------------|----------------------|----------------------|-------------------|
+|       | [Émery](https://github.com/emerymoriconi)  |        |    [#00](https://github.com/ES2-UFPI/Remedius/issues/00)        
+| Novos testes para tela de Estoque e Remoção de testes obsoletos        |  [Raffael](https://github.com/raffaelfernandes)   |          [Inventory.test.tsx](https://github.com/ES2-UFPI/Remedius/pull/140/commits/52a76c1c5b054f2cfab0a61b7a64dcceaee35541)    |             [#136](https://github.com/ES2-UFPI/Remedius/issues/136)              |
+|       |  [Luis Enilton](https://github.com/LuisEnilton)      |   []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)                       |
+|       |   [Carlos](https://github.com/carlos-dani-dev)       |   []()      |[#00](https://github.com/ES2-UFPI/Remedius/issues/00)|
+|       |  [Averinaldo](https://github.com/AveiaPodre)         |    []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)            |
+
+## Refactoring
+
+| Descrição da Refatoração       | Desenvolvedor              | Refatoração            |         Issue relacionada    |
+|--------------------------|----------------------|----------------------|-------------------|
+|       | [Émery](https://github.com/emerymoriconi)  |        |    [#00](https://github.com/ES2-UFPI/Remedius/issues/00)        
+| Extração de métodos de requisição a API da tela de cadastro para uma classe de Serviços        |  [Raffael](https://github.com/raffaelfernandes)   |          [apiServices.ts](https://github.com/ES2-UFPI/Remedius/pull/88/commits/785ad3fcd116a72031860cac891521950c66b8ae)    |             [#87](https://github.com/ES2-UFPI/Remedius/issues/87)              |
+|       |  [Luis Enilton](https://github.com/LuisEnilton)      |   []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)                       |
+|       |   [Carlos](https://github.com/carlos-dani-dev)       |   []()      |[#00](https://github.com/ES2-UFPI/Remedius/issues/00)|
+|       |  [Averinaldo](https://github.com/AveiaPodre)         |    []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)            |
