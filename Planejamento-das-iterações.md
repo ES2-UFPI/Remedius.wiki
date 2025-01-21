@@ -178,14 +178,14 @@
 
 | Backlog    Item                                 | Atividade                                           | Issues | Pontos | Responsável | Finalizada|
 |-------------------------------------------------|-----------------------------------------------------|---------|---------|-------------|-------|
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Controller Evento |[#90](https://github.com/ES2-UFPI/Remedius/issues/90) | 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Service Evento | [#91](https://github.com/ES2-UFPI/Remedius/issues/91)| 5 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Repository Evento | [#93](https://github.com/ES2-UFPI/Remedius/issues/93)| 3 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Controller Evento |[#90](https://github.com/ES2-UFPI/Remedius/issues/90) | 3 | [Émery](https://github.com/emerymoriconi) | :white_check_mark: |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Service Evento | [#91](https://github.com/ES2-UFPI/Remedius/issues/91)| 5 | [Émery](https://github.com/emerymoriconi) | :white_check_mark: |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar Repository Evento | [#93](https://github.com/ES2-UFPI/Remedius/issues/93)| 3 | [Émery](https://github.com/emerymoriconi) | :white_check_mark: |
 | **PB-6: Atualização de Rotinas de Medicação** | Lógica de criação automática do evento com base na data inicial, frequência e duração do tratamento | [#95](https://github.com/ES2-UFPI/Remedius/issues/95)| 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Lógica de marcar evento como concluído ou rejeitado no front | [#97](https://github.com/ES2-UFPI/Remedius/issues/97)| 3 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Atualização do estoque a partir da marcação de evento no back | [#98](https://github.com/ES2-UFPI/Remedius/issues/98) | 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Adicionar validações na interface (ex.: seletores de horário e mensagens de erro) | [#99](https://github.com/ES2-UFPI/Remedius/issues/99)| 3 | | |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar um endpoint que retorna eventos de medicação atrasados pro usuário | [#100](https://github.com/ES2-UFPI/Remedius/issues/100)| 5 | | |
+| **PB-6: Atualização de Rotinas de Medicação** | Criar um endpoint que retorna eventos de medicação atrasados pro usuário | [#100](https://github.com/ES2-UFPI/Remedius/issues/100)| 5 | [Émery](https://github.com/emerymoriconi) | :white_check_mark: |
 | **PB-6: Atualização de Rotinas de Medicação** | Modificar o calendário para ser preenchido com eventos que vem do back | [#101](https://github.com/ES2-UFPI/Remedius/issues/101)| 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Adicionar funcionalidade medicações recentes na tela principal, Medicamentos esquecidos |[#102](https://github.com/ES2-UFPI/Remedius/issues/102) | 5 |[Raffael](https://github.com/raffaelfernandes)| :white_check_mark: |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de estoque | | | | |
@@ -245,7 +245,7 @@
 
 | Descrição do Teste       | Desenvolvedor              | Teste            |         Issue relacionada    |
 |--------------------------|----------------------|----------------------|-------------------|
-|       | [Émery](https://github.com/emerymoriconi)  |        |    [#00](https://github.com/ES2-UFPI/Remedius/issues/00)        
+| Criação de testes para validar a classe TratamentoEventoService.java | [Émery](https://github.com/emerymoriconi)  |   [TratamentoEventoServiceTest.java](https://github.com/ES2-UFPI/Remedius/pull/141/commits/3dc2ab16adf06a036d0009f7a04c1457165fc6bf)     |    [#139](https://github.com/ES2-UFPI/Remedius/issues/139)        
 | Novos testes para tela de Estoque e Remoção de testes obsoletos        |  [Raffael](https://github.com/raffaelfernandes)   |          [Inventory.test.tsx](https://github.com/ES2-UFPI/Remedius/pull/140/commits/52a76c1c5b054f2cfab0a61b7a64dcceaee35541)    |             [#136](https://github.com/ES2-UFPI/Remedius/issues/136)              |
 |       |  [Luis Enilton](https://github.com/LuisEnilton)      |   []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)                       |
 |       |   [Carlos](https://github.com/carlos-dani-dev)       |   []()      |[#00](https://github.com/ES2-UFPI/Remedius/issues/00)|
@@ -255,7 +255,7 @@
 
 | Descrição da Refatoração       | Desenvolvedor              | Refatoração            |         Issue relacionada    |
 |--------------------------|----------------------|----------------------|-------------------|
-|       | [Émery](https://github.com/emerymoriconi)  |        |    [#00](https://github.com/ES2-UFPI/Remedius/issues/00)        
+| Remoção de atributos da classe UsuarioMedicamento e movimentação de métodos para outras classes   | [Émery](https://github.com/emerymoriconi)  |    [UsuarioMedicamentoEntity.java](https://github.com/ES2-UFPI/Remedius/pull/120/commits/c431fd0bc8238b810ca98c178a01f6b468a11ce3)    |    [#89](https://github.com/ES2-UFPI/Remedius/issues/89)        
 | Extração de métodos de requisição a API da tela de cadastro para uma classe de Serviços        |  [Raffael](https://github.com/raffaelfernandes)   |          [apiServices.ts](https://github.com/ES2-UFPI/Remedius/pull/88/commits/785ad3fcd116a72031860cac891521950c66b8ae)    |             [#87](https://github.com/ES2-UFPI/Remedius/issues/87)              |
 |       |  [Luis Enilton](https://github.com/LuisEnilton)      |   []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)                       |
 |       |   [Carlos](https://github.com/carlos-dani-dev)       |   []()      |[#00](https://github.com/ES2-UFPI/Remedius/issues/00)|
