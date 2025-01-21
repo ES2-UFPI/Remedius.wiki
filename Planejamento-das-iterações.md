@@ -188,7 +188,6 @@
 | **PB-6: Atualização de Rotinas de Medicação** | Criar um endpoint que retorna eventos de medicação atrasados pro usuário | [#100](https://github.com/ES2-UFPI/Remedius/issues/100)| 5 | [Émery](https://github.com/emerymoriconi) | :white_check_mark: |
 | **PB-6: Atualização de Rotinas de Medicação** | Modificar o calendário para ser preenchido com eventos que vem do back | [#101](https://github.com/ES2-UFPI/Remedius/issues/101)| 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Adicionar funcionalidade medicações recentes na tela principal, Medicamentos esquecidos |[#102](https://github.com/ES2-UFPI/Remedius/issues/102) | 5 |[Raffael](https://github.com/raffaelfernandes)| :white_check_mark: |
-| **PB-6: Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de estoque | | | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Tela para edição de estoque | [#103](https://github.com/ES2-UFPI/Remedius/issues/103)| 5 | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Integrar Tela para edição de estoque com Backend |[#100](https://github.com/ES2-UFPI/Remedius/issues/100) | | | |
 | **PB-6: Atualização de Rotinas de Medicação** | Criar Protótipo de Tela para edição de medicamento |[#104](https://github.com/ES2-UFPI/Remedius/issues/104) | 3 | | |
