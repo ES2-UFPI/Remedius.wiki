@@ -222,23 +222,27 @@
 ## Sprint Review
 
 ### O que foi planejado
-- 
+- Implementação funcional da administração/controle de rotina de medicações por parte do usuário.
+- Mudanças na estrutura interna do sistema para melhor funcionamento, mais segurança e coerência.
+
 
 ### O que foi implementado
-- 
+- Implementação parcialmente funcional da administração/controle de rotina de medicações por parte do usuário.
+- Implementação funcional do monitoramento de estoque de medicações por parte do usuário.
 
 ## Sprint Retrospective
 
 ### Problemas
-- 
+- Uso de tempo para resolver problemas anteriores
+- Muitas refatorações devido a um sistema inicial pouco coerente
 
 ### Ações
-- 
+- Aproveitar os benefícios das correções e refatorações para implementações futuras
 
 ## Padrões de Projeto
 ### Prototype
 -
-### [...]
+### Observer
 -
 
 ## Testes
