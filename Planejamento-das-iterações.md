@@ -244,7 +244,7 @@
 
 ### Observer
 - O padrão Observer foi implementado no componente de inventário, que lida com Estoques de Medicações. O `StockNotifier` age como o sujeito observável, enquanto o `InventoryManager` é o observador. Quando o estoque de um medicamento é editado, todos os observadores registrados são notificados.
-- A funcionalidade original do código é mantida, mas é adicionada uma camada de abstração que permite uma fácil expansão do sistema de notificações no futuro. Por exemplo, você poderia adicionar mais observadores para lidar com diferentes aspectos da atualização de estoque, como atualizar um banco de dados ou enviar notificações para os usuários.
+- A funcionalidade original do código é mantida, mas é adicionada uma camada de abstração que permite uma fácil expansão do sistema de notificações no futuro. Por exemplo, podemos adicionar mais observadores para lidar com diferentes aspectos da atualização de estoque, como atualizar um banco de dados ou enviar notificações para os usuários.
 
 ## Testes
 
