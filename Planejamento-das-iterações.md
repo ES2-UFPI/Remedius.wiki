@@ -249,7 +249,7 @@
 | Novos testes para tela de Estoque e Remoção de testes obsoletos        |  [Raffael](https://github.com/raffaelfernandes)   |          [Inventory.test.tsx](https://github.com/ES2-UFPI/Remedius/pull/140/commits/52a76c1c5b054f2cfab0a61b7a64dcceaee35541)    |             [#136](https://github.com/ES2-UFPI/Remedius/issues/136)              |
 |       |  [Luis Enilton](https://github.com/LuisEnilton)      |   []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)                       |
 |       |   [Carlos](https://github.com/carlos-dani-dev)       |   []()      |[#00](https://github.com/ES2-UFPI/Remedius/issues/00)|
-|       |  [Averinaldo](https://github.com/AveiaPodre)         |    []()     | [#00](https://github.com/ES2-UFPI/Remedius/issues/00)            |
+|       |  [Averinaldo](https://github.com/AveiaPodre)         |    [List.test.tsx](f7c437ebb00468ecf7896cb359823b553f2b5c93)     | [#135](https://github.com/ES2-UFPI/Remedius/issues/135)            |
 
 ## Refactoring
 
