@@ -169,7 +169,7 @@
 |------------------|----------------|
 | **Data de início** | 14/01/2025    |
 | **Data de término**| 21/01/2025    |
-| **Total de pontos**|             |
+| **Total de pontos**|   99          |
 | **Duração**       | 7 dias        |
 | **Líder**         | [Luis Enilton](https://github.com/LuisEnilton) |
 
